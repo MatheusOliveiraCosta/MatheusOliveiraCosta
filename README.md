@@ -32,5 +32,5 @@ Outros projetos: [Organizer, gerenciamento de tarefas em Java e Spring Boot](htt
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./profile-3d-contrib/profile-night-green.svg">
-  <img src="./profile-3d-contrib/profile-season-animate.svg" alt="Calendário de contribuições de Matheus no GitHub, representado em três dimensões." width="100%">
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="Calendário de contribuições de Matheus no GitHub, representado em três dimensões." width="100%">
 </picture>
