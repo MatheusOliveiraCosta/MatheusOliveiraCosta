@@ -7,11 +7,6 @@ Estudo Engenharia de Software na **UTFPR, em Cornélio Procópio**, e atuo como 
 ## Linguagens utilizadas
 <img src="./assets/linguagens.svg" width="588" alt="JavaScript, TypeScript, Python, Java, HTML, CSS, SQL, DAX e Power Query M">
 
-## Design e experiência
-
-- **Unect Jr. · UI/UX** — Desenhei cinco telas principais do UnectOS no Figma e detalhei 24 variações de estado, incluindo carregamento, ausência de dados e erro. Usei componentes HeroUI e ícones Radix na entrega para desenvolvimento.
-- **MEI-U · Extensão na UTFPR** — Desenvolvi em Vue.js um painel de acompanhamento de pacientes com registros de higienização e posição de decúbito. Usei dados simulados e atualização a cada cinco segundos para trabalhar na interface enquanto a API era desenvolvida.
-
 **Formação** · Bacharelado em Engenharia de Software, UTFPR · conclusão prevista para dezembro de 2027.  
 **Idiomas** · Português e inglês intermediário, com leitura técnica avançada.
 
