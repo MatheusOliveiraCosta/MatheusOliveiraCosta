@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="218" viewBox="0 0 960 218" role="img" aria-labelledby="title desc">
+<title id="title">Matheus Oliveira Costa</title><desc id="desc">Desenvolvimento full stack e design de interfaces. Uma interface, um trecho de código e um gráfico representam as etapas de um projeto.</desc>
+<style>
+text{font-family:system-ui,-apple-system,'Segoe UI',sans-serif}.pulse{stroke-dasharray:7 115;stroke-dashoffset:122;animation:travel 2.6s ease-in-out 1}.bars{transform-box:fill-box;transform-origin:bottom;animation:rise 1.2s ease-out 1}@keyframes travel{to{stroke-dashoffset:0}}@keyframes rise{from{transform:scaleY(.35)}to{transform:scaleY(1)}}@media(prefers-reduced-motion:reduce){.pulse,.bars{animation:none}}
+</style>
+<rect width="960" height="218" rx="18" fill="#101b28"/>
+<path d="M33 46h30" stroke="#64e4c4" stroke-width="4"/>
+<text x="32" y="107" fill="#f4f8fb" font-size="45" font-weight="700" letter-spacing="-1.6">Matheus Oliveira Costa</text>
+<text x="34" y="150" fill="#a3e6d8" font-size="22">Desenvolvimento full stack e UI/UX</text>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M595 86h136l25 26h116" stroke="#396075" stroke-width="2" fill="none"/>
+<path class="pulse" d="M595 86h136l25 26h116" stroke="#a4f0d9" stroke-width="3" fill="none"/>
+<rect x="568" y="42" width="120" height="85" rx="9" fill="#1c3141" stroke="#53878a"/>
+<path d="M568 64h120" stroke="#53878a"/><circle cx="580" cy="53" r="2.5" fill="#8de5c8"/><path d="M583 78h38v34h-38z" fill="#315a60"/><path d="M632 80h38m-38 12h28m-28 12h21" stroke="#8de5c8" stroke-width="3"/>
+<rect x="696" y="106" width="94" height="69" rx="9" fill="#243346" stroke="#6e8eab"/><path d="m722 132-9 8 9 8m40-16 9 8-9 8m-14-20-10 24" fill="none" stroke="#c3dbff" stroke-width="3"/>
+<rect x="826" y="59" width="94" height="86" rx="9" fill="#203440" stroke="#53878a"/><g class="bars" fill="#78dbc2"><rect x="844" y="103" width="11" height="24" rx="2"/><rect x="863" y="91" width="11" height="36" rx="2"/><rect x="882" y="77" width="11" height="50" rx="2"/></g></g></svg>
