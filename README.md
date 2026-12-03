@@ -2,12 +2,9 @@
 
 Estudo Engenharia de Software na **UTFPR, em Cornélio Procópio**, e atuo como **assessor de design na Unect Jr.** Gosto de trabalhar dos dois lados de uma interface: no Figma, desenho o que a pessoa vê quando os dados carregam, chegam ou falham. No código, construo a API e a tela que dão forma a esse fluxo.
 
-Busco oportunidades de **estágio ou júnior em desenvolvimento full stack**. [Converse comigo no LinkedIn ↗](https://www.linkedin.com/in/matheus-oliveira-costa-9b81352b0)
+[Converse comigo no LinkedIn ↗](https://www.linkedin.com/in/matheus-oliveira-costa-9b81352b0)
 
 ## Linguagens utilizadas
-
-Nos meus repositórios públicos, de 2 de junho a 2 de dezembro de 2026.
-
 <img src="./assets/linguagens.svg" width="588" alt="JavaScript, TypeScript, Python, Java, HTML, CSS, SQL, DAX e Power Query M">
 
 ## Design e experiência
