@@ -1,41 +1,36 @@
-# Olá, sou Matheus Oliveira Costa 👋
+<h1 align="center"><img src="./assets/perfil-matheus.svg" alt="Matheus Oliveira Costa — Desenvolvimento full stack e UI/UX" width="100%"></h1>
 
----
+Estudo Engenharia de Software na **UTFPR, em Cornélio Procópio**, e atuo como **assessor de design na Unect Jr.** Gosto de trabalhar dos dois lados de uma interface: no Figma, desenho o que a pessoa vê quando os dados carregam, chegam ou falham. No código, construo a API e a tela que dão forma a esse fluxo.
 
-<img src="./profile-3d-contrib/profile-night-green.svg" alt="Meu gráfico do GitHub" />
+Busco oportunidades de **estágio ou júnior em desenvolvimento full stack**. [Converse comigo no LinkedIn ↗](https://www.linkedin.com/in/matheus-oliveira-costa-9b81352b0)
 
----
+## Projetos selecionados
 
-## Sobre mim
-🎓 Estudante do 6º período de Engenharia de Software na UTFPR (Campus Cornélio Procópio).
-🚀 Desenvolvendo projetos back-end e explorando a integração de sistemas.
-🌱 Aprofundando conhecimentos em Java (Spring Boot) para back-end e Python para Data Science/Machine Learning.
-👯 Buscando minha primeira oportunidade de estágio para gerar valor e crescer na área de TI.
+### [Sistema de Gerenciamento de Biblioteca ↗](https://github.com/MatheusOliveiraCosta/Projeto_backend2)
 
----
+Construí seis telas em React para gerenciar livros, leitores e empréstimos. A API tem 18 endpoints e diferencia o acesso de administradores, bibliotecários e leitores. Documentei as rotas com Swagger e preparei a API e o banco para rodar com Docker Compose.
 
-## 🛠️ Ferramentas e Tecnologias
+**React · Node.js · Express · Sequelize · MySQL**
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+### [Análise de Cotações ↗](https://github.com/MatheusOliveiraCosta/Analise_cotacoes)
 
----
+Criei um pipeline em Python que coleta cotações e calcula indicadores. A API em FastAPI serve os dados ao painel em React, onde é possível comparar períodos e ler um resumo por ativo. A integração com a Groq recebe os dados calculados para gerar esse resumo.
 
-## 💻 Projetos em Destaque
+**Python · Pandas · FastAPI · SQLAlchemy · React · Tailwind CSS**
 
-* **[Organizer-Java-Backend](#)**: Um sistema robusto de gerenciamento de tarefas. O projeto integra um back-end estruturado em Java e Spring Boot com uma interface front-end construída com React.js, utilizando MySQL para persistência de dados.
-* **[E-Logic Car](#)**: Uma interface web conceitual para uma concessionária de carros elétricos, desenvolvida para aprimorar habilidades práticas de front-end utilizando HTML, CSS e JavaScript.
+Outros projetos: [Organizer, gerenciamento de tarefas em Java e Spring Boot](https://github.com/MatheusOliveiraCosta/Organizer-Java-Backend) · [E-Logic Car, interface de uma concessionária de elétricos](https://github.com/MatheusOliveiraCosta/Projeto-Web-Front-End-E-logic-Car)
 
----
+## Design e experiência
 
-## 🔗 Conecte-se Comigo
-<p align="left">
-  <a href="https://www.linkedin.com/in/matheus-oliveira-costa-9b81352b0" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+- **Unect Jr. · UI/UX** — Desenhei cinco telas principais do UnectOS no Figma e detalhei 24 variações de estado, incluindo carregamento, ausência de dados e erro. Usei componentes HeroUI e ícones Radix na entrega para desenvolvimento.
+- **MEI-U · Extensão na UTFPR** — Desenvolvi em Vue.js um painel de acompanhamento de pacientes com registros de higienização e posição de decúbito. Usei dados simulados e atualização a cada cinco segundos para trabalhar na interface enquanto a API era desenvolvida.
+
+**Formação** · Bacharelado em Engenharia de Software, UTFPR · conclusão prevista para dezembro de 2027.  
+**Idiomas** · Português e inglês intermediário, com leitura técnica avançada.
+
+## Contribuições no GitHub
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./profile-3d-contrib/profile-night-green.svg">
+  <img src="./profile-3d-contrib/profile-season-animate.svg" alt="Calendário de contribuições de Matheus no GitHub, representado em três dimensões." width="100%">
+</picture>
