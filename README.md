@@ -2,7 +2,7 @@
 
 Estudo Engenharia de Software na **UTFPR, em Cornélio Procópio**, e atuo como **assessor de design na Unect Jr.** Transformo dados em telas que qualquer pessoa entende: faço a coleta, a API e a interface.
 
-**[Fale comigo no LinkedIn ↗](https://www.linkedin.com/in/matheus-oliveira-costa-9b81352b0)**
+**[Fale comigo no LinkedIn](https://www.linkedin.com/in/matheus-oliveira-costa-9b81352b0)**
 
 ## Projetos
 
@@ -16,7 +16,7 @@ Funciona sem servidor: o GitHub Actions coleta os dados e o site lê o resultado
 
 `Python` `React` `FastAPI` `GitHub Actions`
 
-**[Abrir o site ↗](https://coinview-brasil.vercel.app)** · [Ver o código](https://github.com/MatheusOliveiraCosta/Analise_cotacoes)
+**[Abrir o site](https://coinview-brasil.vercel.app)** · [Ver o código](https://github.com/MatheusOliveiraCosta/Analise_cotacoes)
 
 <br clear="both">
 
@@ -30,7 +30,7 @@ Projeto em grupo na UTFPR, com a extensão Despertar para a Ciência.
 
 `Vue 3` `TypeScript` `FastAPI` `PostgreSQL`
 
-**[Abrir o site ↗](https://ecomonitor-brasil.vercel.app)** · [Ver o código](https://github.com/MatheusOliveiraCosta/Dashboard-Preditivo-de-Desmatamento)
+**[Abrir o site](https://ecomonitor-brasil.vercel.app)** · [Ver o código](https://github.com/MatheusOliveiraCosta/Dashboard-Preditivo-de-Desmatamento)
 
 <br clear="both">
 
@@ -44,7 +44,7 @@ Usa dados fictícios, e testes automáticos conferem as contas a cada mudança.
 
 `Power BI` `DAX` `Power Query` `Python`
 
-**[Ver o painel e o código ↗](https://github.com/MatheusOliveiraCosta/Acompanhamento-de-obras)**
+**[Ver o painel e o código](https://github.com/MatheusOliveiraCosta/Acompanhamento-de-obras)**
 
 <br clear="both">
 
