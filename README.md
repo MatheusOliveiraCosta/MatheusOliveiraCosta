@@ -2,7 +2,7 @@
 
 Estudo Engenharia de Software na **UTFPR, em Cornélio Procópio**, e atuo como **assessor de design na Unect Jr.** Transformo dados em telas que qualquer pessoa entende: faço a coleta, a API e a interface.
 
-**[Fale comigo no LinkedIn](https://www.linkedin.com/in/matheus-oliveira-costa-9b81352b0)**
+**[Ver meu portfólio](https://matheusoliveiracosta.github.io/)** · **[Fale comigo no LinkedIn](https://www.linkedin.com/in/matheus-oliveira-costa-9b81352b0)**
 
 ## Projetos
 
